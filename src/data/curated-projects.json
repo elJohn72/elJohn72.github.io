@@ -147,48 +147,6 @@
     "image": null
   },
   {
-    "id": "ajenza-ops",
-    "repo": "elJohn72/ajenza-ops-systems",
-    "featured": false,
-    "category": "automation",
-    "locales": {
-      "es": {
-        "title": "AJENZA Ops Systems",
-        "summary": "Automatizaciones operativas para flujos de trabajo y procesos internos de AJENZA.",
-        "role": "Desarrollo de automatización"
-      },
-      "en": {
-        "title": "AJENZA Ops Systems",
-        "summary": "Operational automations for AJENZA workflows and internal processes.",
-        "role": "Automation development"
-      }
-    },
-    "tags": ["automation", "JavaScript"],
-    "demoUrl": null,
-    "image": null
-  },
-  {
-    "id": "robotica",
-    "repo": "elJohn72/Robotica",
-    "featured": true,
-    "category": "robotics",
-    "locales": {
-      "es": {
-        "title": "Robótica",
-        "summary": "Repositorio de cursos, G-code y materiales de robótica educativa y fabricación digital.",
-        "role": "Autor / instructor"
-      },
-      "en": {
-        "title": "Robotics",
-        "summary": "Repository of courses, G-code, and materials for educational robotics and digital fabrication.",
-        "role": "Author / instructor"
-      }
-    },
-    "tags": ["robotics", "G-code", "education"],
-    "demoUrl": null,
-    "image": null
-  },
-  {
     "id": "fundamentos-programacion",
     "repo": "elJohn72/2024FundamentosDeLaProgramacion",
     "featured": false,

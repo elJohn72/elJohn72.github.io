@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import HeroSection from '../../components/HeroSection.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
+import WorkWithMe from '../../components/WorkWithMe.astro';
 import ProductionSites from '../../components/ProductionSites.astro';
 import { getUi } from '../../i18n/ui';
 import { profile, getFeaturedProjects } from '../../lib/data';
@@ -19,6 +20,8 @@ const pathname = Astro.url.pathname;
     ctaCv={t.hero.ctaCv}
     ctaContact={t.hero.ctaContact}
   />
+
+  <WorkWithMe locale={locale} />
 
   <section class="page-shell !py-12">
     <p class="section-label">// live</p>

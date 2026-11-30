@@ -27,6 +27,7 @@ export const ui = {
       credentials: 'Títulos y certificaciones',
       productionSites: 'Sitios en producción',
       social: 'Redes sociales',
+      workWithMe: 'Trabajemos juntos',
     },
     project: {
       viewRepo: 'Ver en GitHub',
@@ -73,7 +74,7 @@ export const ui = {
     },
     contact: {
       title: 'Contacto',
-      subtitle: '¿Colaboramos en ingeniería, salud oral, educación o proyectos tecnológicos?',
+      subtitle: '¿Diriges un colegio, una clínica o un negocio? Cuéntame qué quieres resolver.',
       email: 'Correo',
     },
     footer: {
@@ -110,6 +111,7 @@ export const ui = {
       credentials: 'Degrees & certifications',
       productionSites: 'Live websites',
       social: 'Social media',
+      workWithMe: 'Let\'s work together',
     },
     project: {
       viewRepo: 'View on GitHub',
@@ -156,7 +158,7 @@ export const ui = {
     },
     contact: {
       title: 'Contact',
-      subtitle: 'Let\'s collaborate on engineering, oral health, education, or tech projects.',
+      subtitle: 'Do you run a school, a clinic or a business? Tell me what you want to solve.',
       email: 'Email',
     },
     footer: {

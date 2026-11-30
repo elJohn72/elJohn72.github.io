@@ -15,8 +15,8 @@ const { locale, ctaProjects, ctaCv, ctaContact } = Astro.props;
 const statusLabel = locale === 'es' ? 'sistema en línea' : 'system online';
 const stackItems =
   locale === 'es'
-    ? ['HigieneDental', 'Ing.Electromecánico', 'Ing.TI_OTI']
-    : ['DentalHygiene', 'Electromechanical', 'IT_OTI'];
+    ? ['Robótica', 'Software', 'IA_aplicada']
+    : ['Robotics', 'Software', 'Applied_AI'];
 ---
 
 <section class="relative overflow-hidden border-b border-slate-800/80">
@@ -30,7 +30,7 @@ const stackItems =
       </div>
 
       <p class="section-label mb-2">
-        {locale === 'es' ? '// portafolio técnico' : '// technical portfolio'}
+        {locale === 'es' ? '// tecnología para colegios, clínicas y negocios' : '// technology for schools, clinics and businesses'}
       </p>
 
       <h1 class="font-display text-3xl font-bold leading-[1.1] tracking-tight break-words sm:text-4xl md:text-5xl lg:text-6xl">
