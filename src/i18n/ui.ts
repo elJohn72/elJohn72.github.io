@@ -74,7 +74,7 @@ export const ui = {
     },
     contact: {
       title: 'Contacto',
-      subtitle: '¿Colaboramos en ingeniería, salud oral, educación o proyectos tecnológicos?',
+      subtitle: '¿Diriges un colegio, una clínica o un negocio? Cuéntame qué quieres resolver.',
       email: 'Correo',
     },
     footer: {
@@ -158,7 +158,7 @@ export const ui = {
     },
     contact: {
       title: 'Contact',
-      subtitle: 'Let\'s collaborate on engineering, oral health, education, or tech projects.',
+      subtitle: 'Do you run a school, a clinic or a business? Tell me what you want to solve.',
       email: 'Email',
     },
     footer: {
