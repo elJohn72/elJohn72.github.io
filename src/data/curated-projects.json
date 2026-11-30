@@ -7,13 +7,13 @@
     "locales": {
       "es": {
         "title": "AJTecnology",
-        "summary": "Empresa fundada por un Ing. en TI y electromecánico: robótica, EdTech, IoT, automatización y EcoGrow. Sitio en producción.",
-        "role": "Fundador — Ing. en TI"
+        "summary": "Mi empresa de tecnología: robótica educativa para colegios, software a medida, IoT e impresión 3D. Sitio en producción.",
+        "role": "Fundador y director"
       },
       "en": {
         "title": "AJTecnology",
-        "summary": "Company founded by an IT and electromechanical engineer: robotics, EdTech, IoT, automation, and EcoGrow. Live corporate site.",
-        "role": "Founder — IT Engineer"
+        "summary": "My technology company: educational robotics for schools, custom software, IoT, and 3D printing. Live site.",
+        "role": "Founder and director"
       }
     },
     "tags": ["production", "EdTech", "robotics"],
@@ -21,24 +21,24 @@
     "image": null
   },
   {
-    "id": "ajdent",
-    "repo": null,
+    "id": "ajt-learning",
+    "repo": "elJohn72/ajt-learning-platform",
     "featured": true,
-    "category": "healthtech",
+    "category": "edtech",
     "locales": {
       "es": {
-        "title": "AJ Dent",
-        "summary": "Sitio en producción para higiene dental, prevención y marca personal en salud oral — AJ Dent.",
-        "role": "Fundador / higienista dental"
+        "title": "AJT Learning Platform",
+        "summary": "Monorepo de plataforma de aprendizaje para cursos, contenidos y experiencias educativas digitales.",
+        "role": "Arquitecto / desarrollo full-stack"
       },
       "en": {
-        "title": "AJ Dent",
-        "summary": "Live site for dental hygiene, prevention, and personal brand in oral health.",
-        "role": "Founder / dental hygienist"
+        "title": "AJT Learning Platform",
+        "summary": "Learning platform monorepo for courses, content, and digital educational experiences.",
+        "role": "Architect / full-stack development"
       }
     },
-    "tags": ["production", "dental hygiene", "health"],
-    "demoUrl": "https://ajdent.site",
+    "tags": ["EdTech", "JavaScript", "monorepo"],
+    "demoUrl": "https://ajtecnology.com",
     "image": null
   },
   {
@@ -126,24 +126,24 @@
     "image": null
   },
   {
-    "id": "ajt-learning",
-    "repo": "elJohn72/ajt-learning-platform",
+    "id": "ajdent",
+    "repo": null,
     "featured": true,
-    "category": "edtech",
+    "category": "healthtech",
     "locales": {
       "es": {
-        "title": "AJT Learning Platform",
-        "summary": "Monorepo de plataforma de aprendizaje para cursos, contenidos y experiencias educativas digitales.",
-        "role": "Arquitecto / desarrollo full-stack"
+        "title": "AJDent",
+        "summary": "Sitio web del centro odontológico que cofundé; llevo su operación digital.",
+        "role": "Cofundador"
       },
       "en": {
-        "title": "AJT Learning Platform",
-        "summary": "Learning platform monorepo for courses, content, and digital educational experiences.",
-        "role": "Architect / full-stack development"
+        "title": "AJDent",
+        "summary": "Website of the dental center I co-founded; I run its digital operation.",
+        "role": "Co-founder"
       }
     },
-    "tags": ["EdTech", "JavaScript", "monorepo"],
-    "demoUrl": "https://ajtecnology.com",
+    "tags": ["production", "dental hygiene", "health"],
+    "demoUrl": "https://ajdent.site",
     "image": null
   },
   {
