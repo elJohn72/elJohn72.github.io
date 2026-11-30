@@ -5,14 +5,14 @@
   "degrees": [
     {
       "locales": {
-        "es": "Desarrollador Full-Stack",
-        "en": "Full-Stack Developer"
+        "es": "Tecnólogo Electromecánico",
+        "en": "Electromechanical Technologist"
       }
     },
     {
       "locales": {
-        "es": "Electromecánico",
-        "en": "Electromechanical Technologist"
+        "es": "Profesor de Robótica",
+        "en": "Robotics Teacher"
       }
     },
     {
@@ -20,21 +20,12 @@
         "es": "Ing. en TI (en curso, UEA)",
         "en": "IT Engineering (in progress, UEA)"
       }
-    },
-    {
-      "locales": {
-        "es": "Higienista Dental",
-        "en": "Dental Hygienist"
-      }
     }
   ],
   "social": {
     "github": "https://github.com/elJohn72",
     "linkedin": "https://www.linkedin.com/in/john-miraba/",
-    "facebook": "https://www.facebook.com/profile.php?id=100067697782298",
-    "instagram": "https://www.instagram.com/ayjtecnology/",
-    "tiktok": "https://www.tiktok.com/@ayjtecnology",
-    "youtube": "https://www.youtube.com/@ajtecnology"
+    "facebook": "https://www.facebook.com/profile.php?id=100067697782298"
   },
   "productionSites": [
     {
@@ -43,6 +34,11 @@
       "locales": {
         "es": "Empresa de innovación: robótica, EdTech, IoT, automatización y desarrollo de software.",
         "en": "Innovation company: robotics, EdTech, IoT, automation, and software development."
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/ayjtecnology/",
+        "tiktok": "https://www.tiktok.com/@ayjtecnology",
+        "youtube": "https://www.youtube.com/@ajtecnology"
       }
     },
     {
@@ -127,59 +123,51 @@
     }
   ],
   "title": {
-    "es": "Desarrollador Full-Stack · IA aplicada a marketing y operaciones",
-    "en": "Full-Stack Developer · AI applied to marketing and operations"
+    "es": "Robótica educativa, software a medida e IA aplicada para colegios, clínicas y negocios",
+    "en": "Educational robotics, custom software and applied AI for schools, clinics and businesses"
   },
   "bio": {
-    "es": "Soy John Miraba. Construyo productos digitales de extremo a extremo y les integro inteligencia artificial: plataformas en producción, agentes LLM conectados por MCP a los sistemas reales del negocio y automatización del embudo de marketing hasta el cobro. Fundador de AJTecnology y cofundador de AJDent, con base en electromecánica y robótica, docencia activa en la U.E. Andrés Bello y estudios de Ingeniería en TI en la Universidad Estatal Amazónica.",
-    "en": "I'm John Miraba. I build digital products end to end and wire AI into them: production platforms, LLM agents connected through MCP to the real business systems, and marketing-funnel automation all the way to checkout. Founder of AJTecnology and co-founder of AJDent, grounded in electromechanics and robotics, teaching at U.E. Andrés Bello, and studying IT Engineering at Universidad Estatal Amazónica."
+    "es": "Soy John Miraba. Construyo tecnología que se usa de verdad, desde Quinindé, Esmeraldas. Fundé AJTecnology, donde llevo robótica educativa a colegios, desarrollo software propio en producción —una plataforma de cursos en línea y Vinella, un software de gestión para clínicas dentales— y aplico inteligencia artificial a la operación diaria de un negocio. Soy tecnólogo electromecánico, profesor de robótica en la U.E. Particular Andrés Bello y estudiante de Ingeniería en TI en la Universidad Estatal Amazónica.",
+    "en": "I'm John Miraba. I build technology that actually gets used, from Quinindé, Esmeraldas, Ecuador. I founded AJTecnology, where I bring educational robotics to schools, develop in-house software running in production —an online course platform and Vinella, practice-management software for dental clinics— and apply AI to the day-to-day operation of a business. I'm an electromechanical technologist, a robotics teacher at U.E. Particular Andrés Bello, and an IT Engineering student at Universidad Estatal Amazónica."
   },
   "highlights": {
     "es": [
-      "IA aplicada: +20 agentes LLM y 16 servidores MCP integrados a correo, CRM, WhatsApp, contabilidad y redes",
-      "Full-Stack: dos plataformas propias en producción (e-learning y software clínico dental)",
-      "Marketing técnico: Meta Graph API, WhatsApp Cloud API, SEO y embudo automatizado hasta el cobro",
-      "Robótica, IoT y electromecánica — del taller al código, con docencia en la U.E. Andrés Bello"
+      "Robótica educativa: currículo por proyectos con Arduino y Tinkercad, con docencia en la U.E. Particular Andrés Bello",
+      "Software propio en producción: plataforma de e-learning y software de gestión para clínicas dentales",
+      "IA aplicada: agentes LLM conectados por MCP a correo, CRM, WhatsApp y contabilidad, con aprobación humana",
+      "Prototipado: electrónica con ESP32, diseño de PCB e impresión 3D"
     ],
     "en": [
-      "Applied AI: 20+ LLM agents and 16 MCP servers wired into email, CRM, WhatsApp, accounting, and social",
-      "Full-Stack: two in-house platforms in production (e-learning and dental clinical software)",
-      "Technical marketing: Meta Graph API, WhatsApp Cloud API, SEO, and an automated funnel through checkout",
-      "Robotics, IoT, and electromechanics — from the shop floor to code, teaching at U.E. Andrés Bello"
+      "Educational robotics: project-based curriculum with Arduino and Tinkercad, teaching at U.E. Particular Andrés Bello",
+      "In-house software in production: e-learning platform and practice-management software for dental clinics",
+      "Applied AI: LLM agents connected through MCP to email, CRM, WhatsApp and accounting, with human approval",
+      "Prototyping: ESP32 electronics, PCB design and 3D printing"
     ]
   },
   "skills": [
     {
-      "name": "IA aplicada / Agentes LLM / MCP",
-      "level": 92
+      "name": "Robótica · IoT · Fabricación digital"
     },
     {
-      "name": "Full-Stack (Next.js · Node · Prisma)",
-      "level": 90
+      "name": "Docencia (Andrés Bello)"
     },
     {
-      "name": "Marketing técnico / SEO / Meta API",
-      "level": 88
+      "name": "Full-Stack (Next.js · Node · Prisma)"
     },
     {
-      "name": "Python / Automatización",
-      "level": 90
+      "name": "IA aplicada / Agentes LLM / MCP"
     },
     {
-      "name": "Robótica · IoT · Fabricación digital",
-      "level": 82
+      "name": "Python / Automatización"
     },
     {
-      "name": "Electromecánica industrial",
-      "level": 85
+      "name": "Marketing técnico / SEO / Meta API"
     },
     {
-      "name": "Docencia (Andrés Bello)",
-      "level": 95
+      "name": "Electromecánica industrial"
     },
     {
-      "name": "Higiene dental / Salud oral",
-      "level": 92
+      "name": "Higiene dental / Salud oral"
     }
   ],
   "roles": {

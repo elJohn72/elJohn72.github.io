@@ -15,6 +15,7 @@ export interface ProductionSite {
   url: string;
   label: string;
   locales: Record<Locale, string>;
+  social?: Record<string, string>;
 }
 
 export interface CvFile {
@@ -39,7 +40,7 @@ export interface Profile {
   title: Record<Locale, string>;
   bio: Record<Locale, string>;
   highlights: Record<Locale, string[]>;
-  skills: { name: string; level: number }[];
+  skills: { name: string }[];
   roles: Record<string, Record<Locale, string>>;
   timeline: {
     year: string;
@@ -108,7 +109,7 @@ export type CvProjectStatus = 'produccion' | 'desarrollo' | 'validacion' | 'publ
 
 export interface CvProject {
   id: string;
-  name: string;
+  name: L10n | string;
   status: CvProjectStatus;
   year: string;
   role: L10n;

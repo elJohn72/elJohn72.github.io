@@ -27,6 +27,7 @@ export const ui = {
       credentials: 'Títulos y certificaciones',
       productionSites: 'Sitios en producción',
       social: 'Redes sociales',
+      workWithMe: 'Trabajemos juntos',
     },
     project: {
       viewRepo: 'Ver en GitHub',
@@ -110,6 +111,7 @@ export const ui = {
       credentials: 'Degrees & certifications',
       productionSites: 'Live websites',
       social: 'Social media',
+      workWithMe: 'Let\'s work together',
     },
     project: {
       viewRepo: 'View on GitHub',

@@ -150,10 +150,10 @@ for (const f of cv.facets) blurbs[f.id] = f.locales[locale].blurb;
         <article
           class="cv-item card-surface flex flex-col"
           data-facets={p.facets.join(' ')}
-          data-search={`${p.name} ${p.stack.join(' ')} ${p.locales[locale]} ${l(p.role)}`}
+          data-search={`${l(p.name)} ${p.stack.join(' ')} ${p.locales[locale]} ${l(p.role)}`}
         >
           <div class="flex flex-wrap items-start justify-between gap-x-3 gap-y-1.5">
-            <h3 class="min-w-0 font-display text-base font-bold text-white">{p.name}</h3>
+            <h3 class="min-w-0 font-display text-base font-bold text-white">{l(p.name)}</h3>
             <span class={`cv-status cv-status--${p.status}`}>{cv.projectStatus[p.status][locale]}</span>
           </div>
           <p class="mt-1 font-mono text-[10px] uppercase tracking-widest text-slate-500">
