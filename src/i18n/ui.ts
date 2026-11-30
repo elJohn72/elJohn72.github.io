@@ -41,7 +41,7 @@ export const ui = {
     about: {
       title: 'Sobre mí',
       degrees: 'Formación académica',
-      dentalHygiene: 'Higiene dental',
+      dentalHygiene: 'Clínica dental',
       engineering: 'Ingeniería (Electromecánica y OTI)',
       education: 'Formación universitaria (UEA)',
       teaching: 'Docencia — Andrés Bello',
@@ -125,7 +125,7 @@ export const ui = {
     about: {
       title: 'About me',
       degrees: 'Academic background',
-      dentalHygiene: 'Dental hygiene',
+      dentalHygiene: 'Dental clinic',
       engineering: 'Engineering (Electromechanical & IT)',
       education: 'University studies (UEA)',
       teaching: 'Teaching — Andrés Bello',

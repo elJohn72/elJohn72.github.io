@@ -43,10 +43,10 @@
     },
     {
       "url": "https://ajdent.site",
-      "label": "AJ Dent",
+      "label": "AJDent",
       "locales": {
-        "es": "Marca digital en salud oral: higiene dental, prevención y presencia profesional en línea.",
-        "en": "Digital oral-health brand: dental hygiene, prevention, and professional online presence."
+        "es": "Sitio web del centro odontológico AJDent, que cofundé.",
+        "en": "Website of AJDent, the dental center I co-founded."
       }
     }
   ],
@@ -172,8 +172,8 @@
   ],
   "roles": {
     "dentalHygiene": {
-      "es": "Higienista dental enfocado en prevención, educación del paciente y promoción de la salud oral. Lidero la presencia digital de AJ Dent (ajdent.site) como extensión profesional de esa práctica.",
-      "en": "Dental hygienist focused on prevention, patient education, and oral health promotion. I lead AJ Dent's digital presence (ajdent.site) as a professional extension of that work."
+      "es": "Cofundador de AJDent: llevo la operación digital y administrativa del centro odontológico. De sus problemas reales nació Vinella, el software de gestión para clínicas dentales que desarrollo.",
+      "en": "Co-founder of AJDent: I run the dental center's digital and administrative operation. Its real problems led to Vinella, the dental practice management software I build."
     },
     "engineering": {
       "es": "Electromecánico de formación (I.T.S. Sucre) y estudiante de Ingeniería en Tecnologías de la Información en la UEA. Diseño e integro sensores, control, IoT, software y hardware — del taller al código y al producto final.",
@@ -184,8 +184,8 @@
       "en": "I've been studying IT Engineering at Universidad Estatal Amazónica (UEA) since 2024: programming, data structures, OOP, and web development. My academic GitHub repositories reflect that ongoing coursework."
     },
     "teaching": {
-      "es": "Docente en la Unidad Educativa Particular Andrés Bello: enseñanza de fundamentos tecnológicos, programación y competencias digitales en educación secundaria.",
-      "en": "Teacher at Unidad Educativa Particular Andrés Bello: technology fundamentals, programming, and digital skills in secondary education."
+      "es": "Profesor de robótica en la Unidad Educativa Particular Andrés Bello: programa por proyectos con Arduino y Tinkercad para Educación General Básica y Media.",
+      "en": "Robotics teacher at Unidad Educativa Particular Andrés Bello: a project-based program with Arduino and Tinkercad for basic and middle education."
     },
     "entrepreneurship": {
       "es": "Fundador de AJTecnology (ajtecnology.com) y del ecosistema AJENZA: educación en robótica, desarrollo a medida, impresión 3D y software propio, con convenios con unidades educativas.",
@@ -246,7 +246,7 @@
       }
     },
     {
-      "year": "2017 — 2020",
+      "year": "2017 — 2019",
       "title": {
         "es": "Técnico Electromecánico — Enkador S.A.",
         "en": "Electromechanical Technician — Enkador S.A."
