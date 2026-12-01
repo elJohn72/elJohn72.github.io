@@ -87,12 +87,12 @@
       "tag": "health",
       "locales": {
         "es": {
-          "label": "Salud oral",
-          "blurb": "Higienista dental y cofundador de clínica: el dominio que originó el software clínico que desarrollo."
+          "label": "Clínica dental",
+          "blurb": "Cofundador de una clínica dental: el dominio que originó el software clínico que desarrollo."
         },
         "en": {
-          "label": "Oral health",
-          "blurb": "Dental hygienist and clinic co-founder: the domain that generated the clinical software I build."
+          "label": "Dental clinic",
+          "blurb": "Co-founder of a dental clinic: the domain that led to the clinical software I build."
         }
       }
     }
@@ -494,8 +494,8 @@
     {
       "id": "ajdent",
       "role": {
-        "es": "Cofundador · Higienista Dental",
-        "en": "Co-founder · Dental Hygienist"
+        "es": "Cofundador",
+        "en": "Co-founder"
       },
       "org": "AJDent",
       "place": "Quinindé, Ecuador",
@@ -515,18 +515,15 @@
       },
       "bullets": {
         "es": [
-          "Cuidado oral preventivo: profilaxis y tratamiento periodontal, manejo de equipo y educación al paciente.",
           "Digitalización de radiografías, registros de pacientes y agenda de citas; control financiero contra Odoo.",
           "Marketing digital de la marca y captación de pacientes por redes y WhatsApp."
         ],
         "en": [
-          "Preventive oral care: prophylaxis and periodontal treatment, equipment handling, and patient education.",
           "Digitized radiographs, patient records, and appointment scheduling; financial control against Odoo.",
           "Brand digital marketing and patient acquisition through social media and WhatsApp."
         ]
       },
       "stack": [
-        "Salud oral",
         "Gestión clínica",
         "Odoo",
         "Marketing digital"
@@ -634,29 +631,6 @@
       "note": {
         "es": "Base contable y administrativa que hoy uso en el control financiero de las unidades de negocio.",
         "en": "Accounting and administration grounding I still use for the financial control of the business units."
-      }
-    },
-    {
-      "id": "higienista",
-      "degree": {
-        "es": "Certificación en Higienista Dental",
-        "en": "Dental Hygienist Certification"
-      },
-      "school": {
-        "es": "Formación profesional en salud oral",
-        "en": "Professional training in oral health"
-      },
-      "place": "Ecuador",
-      "period": {
-        "es": "2023",
-        "en": "2023"
-      },
-      "facets": [
-        "salud"
-      ],
-      "note": {
-        "es": "Habilitación para la práctica de higiene y prevención oral que ejerzo en AJDent.",
-        "en": "Qualification for the oral hygiene and prevention practice I perform at AJDent."
       }
     }
   ],
